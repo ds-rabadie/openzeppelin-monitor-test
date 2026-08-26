@@ -213,6 +213,9 @@ cargo build
 
 # Set up environment variables
 cp .env.example .env
+
+# Launch 
+RUST_LOG=info cargo run --release
 ```
 
 #### Install Pre-commit Hooks
